@@ -1,0 +1,1442 @@
+[
+  {
+    "week": 1,
+    "home": "Eagles",
+    "away": "Cowboys",
+    "datetime": "2025-09-04T20:20:00-04:00"
+  },
+  {
+    "week": 1,
+    "home": "Chiefs",
+    "away": "Chargers",
+    "datetime": "2025-09-05T20:00:00-04:00"
+  },
+  {
+    "week": 1,
+    "home": "Falcons",
+    "away": "Buccaneers",
+    "datetime": "2025-09-07T13:00:00-04:00"
+  },
+  {
+    "week": 1,
+    "home": "Colts",
+    "away": "Dolphins",
+    "datetime": "2025-09-07T13:00:00-04:00"
+  },
+  {
+    "week": 1,
+    "home": "Jaguars",
+    "away": "Panthers",
+    "datetime": "2025-09-07T13:00:00-04:00"
+  },
+  {
+    "week": 1,
+    "home": "Patriots",
+    "away": "Raiders",
+    "datetime": "2025-09-07T13:00:00-04:00"
+  },
+  {
+    "week": 1,
+    "home": "Saints",
+    "away": "Cardinals",
+    "datetime": "2025-09-07T13:00:00-04:00"
+  },
+  {
+    "week": 1,
+    "home": "Jets",
+    "away": "Steelers",
+    "datetime": "2025-09-07T13:00:00-04:00"
+  },
+  {
+    "week": 1,
+    "home": "Commanders",
+    "away": "Giants",
+    "datetime": "2025-09-07T13:00:00-04:00"
+  },
+  {
+    "week": 1,
+    "home": "Broncos",
+    "away": "Titans",
+    "datetime": "2025-09-07T16:05:00-04:00"
+  },
+  {
+    "week": 1,
+    "home": "Seahawks",
+    "away": "49ers",
+    "datetime": "2025-09-07T16:05:00-04:00"
+  },
+  {
+    "week": 1,
+    "home": "Packers",
+    "away": "Lions",
+    "datetime": "2025-09-07T16:25:00-04:00"
+  },
+  {
+    "week": 1,
+    "home": "Rams",
+    "away": "Texans",
+    "datetime": "2025-09-07T16:25:00-04:00"
+  },
+  {
+    "week": 1,
+    "home": "Bills",
+    "away": "Ravens",
+    "datetime": "2025-09-07T20:20:00-04:00"
+  },
+  {
+    "week": 1,
+    "home": "Browns",
+    "away": "Bengals",
+     "datetime": "2025-09-07T13:00:00-04:00"
+
+  },
+  {
+    "week": 1,
+    "home": "Bears",
+    "away": "Vikings",
+    "datetime": "2025-09-08T20:15:00-04:00"
+  },
+  {
+        "week": 2,
+    "home": "Packers",
+    "away": "Commanders",
+    "datetime": "2025-09-11T20:15:00-04:00"
+  },
+  {
+    "week": 2,
+    "home": "Ravens",
+    "away": "Browns",
+    "datetime": "2025-09-14T13:00:00-04:00"
+  },
+  {
+    "week": 2,
+    "home": "Bengals",
+    "away": "Jaguars",
+    "datetime": "2025-09-14T13:00:00-04:00"
+  },
+  {
+    "week": 2,
+    "home": "Cowboys",
+    "away": "Giants",
+    "datetime": "2025-09-14T13:00:00-04:00"
+  },
+  {
+    "week": 2,
+    "home": "Raiders",
+    "away": "Chargers",
+    "datetime": "2025-09-15T22:00:00-04:00"
+  },
+  {
+    "week": 2,
+    "home": "Lions",
+    "away": "Bears",
+    "datetime": "2025-09-14T13:00:00-04:00"
+  },
+  {
+    "week": 2,
+    "home": "Dolphins",
+    "away": "Patriots",
+    "datetime": "2025-09-14T13:00:00-04:00"
+  },
+  {
+    "week": 2,
+    "home": "Saints",
+    "away": "49ers",
+    "datetime": "2025-09-14T13:00:00-04:00"
+  },
+  {
+    "week": 2,
+    "home": "Jets",
+    "away": "Bills",
+    "datetime": "2025-09-14T13:00:00-04:00"
+  },
+  {
+    "week": 2,
+    "home": "Steelers",
+    "away": "Seahawks",
+    "datetime": "2025-09-14T13:00:00-04:00"
+  },
+  {
+    "week": 2,
+    "home": "Texans",
+    "away": "Buccaneers",
+    "datetime": "2025-09-15T19:00:00-04:00"
+  },
+  {
+    "week": 2,
+    "home": "Vikings",
+    "away": "Falcons",
+    "datetime": "2025-09-14T20:20:00-04:00"
+  },
+  {
+    "week": 2,
+    "home": "Titans",
+    "away": "Rams",
+    "datetime": "2025-09-14T13:00:00-04:00"
+  },
+  {
+    "week": 2,
+    "home": "Cardinals",
+    "away": "Panthers",
+    "datetime": "2025-09-14T16:05:00-04:00"
+  },
+  {
+    "week": 2,
+    "home": "Colts",
+    "away": "Broncos",
+    "datetime": "2025-09-14T16:05:00-04:00"
+  },
+  {
+    "week": 2,
+    "home": "Chiefs",
+    "away": "Eagles",
+    "datetime": "2025-09-14T16:05:00-04:00"
+  },
+  {
+    "week": 3,
+    "home": "Bills",
+    "away": "Dolphins",
+    "datetime": "2025-09-18T20:15:00-04:00"
+  },
+  {
+    "week": 3,
+    "home": "Panthers",
+    "away": "Falcons",
+    "datetime": "2025-09-21T13:00:00-04:00"
+  },
+  {
+    "week": 3,
+    "home": "Browns",
+    "away": "Packers",
+    "datetime": "2025-09-21T13:00:00-04:00"
+  },
+  {
+    "week": 3,
+    "home": "Jaguars",
+    "away": "Texans",
+    "datetime": "2025-09-21T13:00:00-04:00"
+  },
+  {
+    "week": 3,
+    "home": "Vikings",
+    "away": "Bengals",
+    "datetime": "2025-09-21T13:00:00-04:00"
+  },
+  {
+    "week": 3,
+    "home": "Patriots",
+    "away": "Steelers",
+    "datetime": "2025-09-21T13:00:00-04:00"
+  },
+  {
+    "week": 3,
+    "home": "Eagles",
+    "away": "Rams",
+    "datetime": "2025-09-21T13:00:00-04:00"
+  },
+  {
+    "week": 3,
+    "home": "Buccaneers",
+    "away": "Jets",
+    "datetime": "2025-09-21T13:00:00-04:00"
+  },
+  {
+    "week": 3,
+    "home": "Commanders",
+    "away": "Raiders",
+    "datetime": "2025-09-21T13:00:00-04:00"
+  },
+  {
+    "week": 3,
+    "home": "Titans",
+    "away": "Colts",
+    "datetime": "2025-09-21T13:00:00-04:00"
+  },
+  {
+    "week": 3,
+    "home": "Chargers",
+    "away": "Broncos",
+    "datetime": "2025-09-21T16:05:00-04:00"
+  },
+  {
+    "week": 3,
+    "home": "Seahawks",
+    "away": "Saints",
+    "datetime": "2025-09-21T16:05:00-04:00"
+  },
+  {
+    "week": 3,
+    "home": "Bears",
+    "away": "Cowboys",
+    "datetime": "2025-09-21T16:25:00-04:00"
+  },
+  {
+    "week": 3,
+    "home": "49ers",
+    "away": "Cardinals",
+    "datetime": "2025-09-21T16:25:00-04:00"
+  },
+  {
+    "week": 3,
+    "home": "Jets",
+    "away": "Chiefs",
+    "datetime": "2025-09-21T20:20:00-04:00"
+  },
+  {
+    "week": 3,
+    "home": "Ravens",
+    "away": "Lions",
+    "datetime": "2025-09-22T20:15:00-04:00"
+  },
+  {
+    "week": 4,
+    "home": "Cardinals",
+    "away": "Seahawks",
+    "datetime": "2025-09-25T20:15:00-04:00"
+  },
+  {
+    "week": 4,
+    "home": "Steelers",
+    "away": "Vikings",
+    "datetime": "2025-09-28T9:30:00-04:00"
+  },
+  {
+    "week": 4,
+    "home": "Falcons",
+    "away": "Commanders",
+    "datetime": "2025-09-28T13:00:00-04:00"
+  },
+  {
+    "week": 4,
+    "home": "Bills",
+    "away": "Saints",
+    "datetime": "2025-09-28T13:00:00-04:00"
+  },
+  {
+    "week": 4,
+    "home": "Lions",
+    "away": "Browns",
+    "datetime": "2025-09-28T13:00:00-04:00"
+  },
+  {
+    "week": 4,
+    "home": "Texans",
+    "away": "Titans",
+    "datetime": "2025-09-28T13:00:00-04:00"
+  },
+  {
+    "week": 4,
+    "home": "Patriots",
+    "away": "Panthers",
+    "datetime": "2025-09-28T13:00:00-04:00"
+  },
+  {
+    "week": 4,
+    "home": "Giants",
+    "away": "Chargers",
+    "datetime": "2025-09-28T13:00:00-04:00"
+  },
+  {
+    "week": 4,
+    "home": "Buccaneers",
+    "away": "Eagles",
+    "datetime": "2025-09-28T13:00:00-04:00"
+  },
+  {
+    "week": 4,
+    "home": "Rams",
+    "away": "Colts",
+    "datetime": "2025-09-28T16:05:00-04:00"
+  },
+  {
+    "week": 4,
+    "home": "49ers",
+    "away": "Jaguars",
+    "datetime": "2025-09-28T16:05:00-04:00"
+  },
+  {
+    "week": 4,
+    "home": "Chiefs",
+    "away": "Ravens",
+    "datetime": "2025-09-28T16:25:00-04:00"
+  },
+  {
+    "week": 4,
+    "home": "Raiders",
+    "away": "Bears",
+    "datetime": "2025-09-28T16:25:00-04:00"
+  },
+  {
+    "week": 4,
+    "home": "Cowboys",
+    "away": "Packers",
+    "datetime": "2025-09-28T20:20:00-04:00"
+  },
+  {
+    "week": 4,
+    "home": "Dolphins",
+    "away": "Jets",
+    "datetime": "2025-09-29T19:15:00-04:00"
+  },
+  {
+    "week": 4,
+    "home": "Broncos",
+    "away": "Bengals",
+    "datetime": "2025-09-29T20:15:00-04:00"
+  },
+  {
+    "week": 5,
+    "home": "Rams",
+    "away": "49ers",
+    "datetime": "2025-10-02T20:15:00-04:00"
+  },
+  {
+    "week": 5,
+    "home": "Browns",
+    "away": "Vikings",
+    "datetime": "2025-10-05T09:30:00-04:00"
+  },
+  {
+    "week": 5,
+    "home": "Ravens",
+    "away": "Texans",
+    "datetime": "2025-10-05T13:00:00-04:00"
+  },
+  {
+    "week": 5,
+    "home": "Panthers",
+    "away": "Dolphins",
+    "datetime": "2025-10-05T13:00:00-04:00"
+  },
+  {
+    "week": 5,
+    "home": "Colts",
+    "away": "Raiders",
+    "datetime": "2025-10-05T13:00:00-04:00"
+  },
+  {
+    "week": 5,
+    "home": "Saints",
+    "away": "Giants",
+    "datetime": "2025-10-05T13:00:00-04:00"
+  },
+  {
+    "week": 5,
+    "home": "Jets",
+    "away": "Cowboys",
+    "datetime": "2025-10-05T13:00:00-04:00"
+  },
+  {
+    "week": 5,
+    "home": "Eagles",
+    "away": "Broncos",
+    "datetime": "2025-10-05T13:00:00-04:00"
+  },
+  {
+    "week": 5,
+    "home": "Cardinals",
+    "away": "Titans",
+    "datetime": "2025-10-05T16:05:00-04:00"
+  },
+  {
+    "week": 5,
+    "home": "Seahawks",
+    "away": "Buccaneers",
+    "datetime": "2025-10-05T16:05:00-04:00"
+  },
+  {
+    "week": 5,
+    "home": "Bengals",
+    "away": "Lions",
+    "datetime": "2025-10-05T16:25:00-04:00"
+  },
+  {
+    "week": 5,
+    "home": "Chargers",
+    "away": "Commanders",
+    "datetime": "2025-10-05T16:25:00-04:00"
+  },
+  {
+    "week": 5,
+    "home": "Bills",
+    "away": "Patriots",
+    "datetime": "2025-10-05T20:20:00-04:00"
+  },
+  {
+    "week": 5,
+    "home": "Jaguars",
+    "away": "Chiefs",
+    "datetime": "2025-10-06T20:15:00-04:00"
+  },
+  {
+    "week": 6,
+    "home": "Giants",
+    "away": "Eagles",
+    "datetime": "2025-10-09T20:15:00-04:00"
+  },
+  {
+    "week": 6,
+    "home": "Jets",
+    "away": "Broncos",
+    "datetime": "2025-10-12T09:30:00-04:00"
+  },
+  {
+    "week": 6,
+    "home": "Ravens",
+    "away": "Broncos",
+    "datetime": "2025-10-12T13:00:00-04:00"
+  },
+  {
+    "week": 6,
+    "home": "Panthers",
+    "away": "Cowboys",
+    "datetime": "2025-10-12T13:00:00-04:00"
+  },
+  {
+    "week": 6,
+    "home": "Colts",
+    "away": "Cardinals",
+    "datetime": "2025-10-12T13:00:00-04:00"
+  },
+  {
+    "week": 6,
+    "home": "Jaguars",
+    "away": "Seahawks",
+    "datetime": "2025-10-12T13:00:00-04:00"
+  },
+  {
+    "week": 6,
+    "home": "Dolphins",
+    "away": "Chargers",
+    "datetime": "2025-10-12T13:00:00-04:00"
+  },
+  {
+    "week": 6,
+    "home": "Buccaneers",
+    "away": "49ers",
+    "datetime": "2025-10-12T13:00:00-04:00"
+  },  {
+    "week": 6,
+    "home": "Steelers",
+    "away": "Browns",
+    "datetime": "2025-10-12T13:00:00-04:00"
+  },
+  {
+    "week": 6,
+    "home": "Raiders",
+    "away": "Titans",
+    "datetime": "2025-10-12T16:05:00-04:00"
+  },
+  {
+    "week": 6,
+    "home": "Packers",
+    "away": "Bengals",
+    "datetime": "2025-10-12T16:25:00-04:00"
+  },
+  {
+    "week": 6,
+    "home": "Saints",
+    "away": "Patriots",
+    "datetime": "2025-10-12T16:25:00-04:00"
+  },
+  {
+    "week": 6,
+    "home": "Chiefs",
+    "away": "Lions",
+    "datetime": "2025-10-12T20:20:00-04:00"
+  },
+  {
+    "week": 6,
+    "home": "Falcons",
+    "away": "Bills",
+    "datetime": "2025-10-13T19:15:00-04:00"
+  },
+  {
+    "week": 6,
+    "home": "Commanders",
+    "away": "Bears",
+    "datetime": "2025-10-13T20:15:00-04:00"
+  },
+  {
+    "week": 7,
+    "home": "Bengals",
+    "away": "Steelers",
+    "datetime": "202510-16T20:15:00-04:00"
+  },
+  {
+    "week": 7,
+    "home": "Jaguars",
+    "away": "Rams",
+    "datetime": "2025-10-19T09:30:00-04:00"
+  },
+  {
+    "week": 7,
+    "home": "Bears",
+    "away": "Saints",
+    "datetime": "2025-10-19T13:00:00-04:00"
+  },
+  {
+    "week": 7,
+    "home": "Browns",
+    "away": "Dolphins",
+    "datetime": "2025-10-19T13:00:00-04:00"
+  },
+  {
+    "week": 7,
+    "home": "Chiefs",
+    "away": "Raiders",
+    "datetime": "2025-10-19T13:00:00-04:00"
+  },
+  {
+    "week": 7,
+    "home": "Vikings",
+    "away": "Eagles",
+    "datetime": "2025-10-19T13:00:00-04:00"
+  },
+  {
+    "week": 7,
+    "home": "Jets",
+    "away": "Panthers",
+    "datetime": "2025-10-19T13:00:00-04:00"
+  },
+  {
+    "week": 7,
+    "home": "Titans",
+    "away": "Patriots",
+    "datetime": "2025-10-19T13:00:00-04:00"
+  },
+  {
+    "week": 7,
+    "home": "Broncos",
+    "away": "Giants",
+    "datetime": "2025-10-19T16:05:00-04:00"
+  },
+  {
+    "week": 7,
+    "home": "Chargers",
+    "away": "Colts",
+    "datetime": "2025-10-19T16:05:00-04:00"
+  },
+  {
+    "week": 7,
+    "home": "Cardinals",
+    "away": "Packers",
+    "datetime": "2025-10-19T16:25:00-04:00"
+  },
+  {
+    "week": 7,
+    "home": "Cowboys",
+    "away": "Commanders",
+    "datetime": "2025-10-19T16:25:00-04:00"
+  },
+  {
+    "week": 7,
+    "home": "49ers",
+    "away": "Falcons",
+    "datetime": "2025-10-19T20:20:00-04:00"
+  },
+  {
+    "week": 7,
+    "home": "Lions",
+    "away": "Buccaneers",
+    "datetime": "2025-10-20T19:00:00-04:00"
+  },
+  {
+    "week": 7,
+    "home": "Seahawks",
+    "away": "Texans",
+    "datetime": "2025-10-20T22:00:00-04:00"
+  },
+  {
+    "week": 8,
+    "home": "Chargers",
+    "away": "Vikings",
+    "datetime": "2025-10-23T20:15:00-04:00"
+  },
+  {
+    "week": 8,
+    "home": "Falcons",
+    "away": "Dolphins",
+    "datetime": "2025-10-26T13:00:00-04:00"
+  },
+  {
+    "week": 8,
+    "home": "Ravens",
+    "away": "Bears",
+    "datetime": "2025-10-26T13:00:00-04:00"
+  },
+  {
+    "week": 8,
+    "home": "Panthers",
+    "away": "Bills",
+    "datetime": "2025-10-26T13:00:00-04:00"
+  },
+  {
+    "week": 8,
+    "home": "Jets",
+    "away": "Bengals",
+    "datetime": "2025-10-26T13:00:00-04:00"
+  },
+  {
+    "week": 8,
+    "home": "Texans",
+    "away": "49ers",
+    "datetime": "2025-10-26T13:00:00-04:00"
+  },
+  {
+    "week": 8,
+    "home": "Patriots",
+    "away": "Browns",
+    "datetime": "2025-10-26T13:00:00-04:00"
+  },
+  {
+    "week": 8,
+    "home": "Eagles",
+    "away": "Giants",
+    "datetime": "2025-10-26T13:00:00-04:00"
+  },
+  {
+    "week": 8,
+    "home": "Saints",
+    "away": "Buccaneers",
+    "datetime": "2025-10-26T16:05:00-04:00"
+  },
+  {
+    "week": 8,
+    "home": "Broncos",
+    "away": "Cowboys",
+    "datetime": "2025-10-26T16:25:00-04:00"
+  },
+  {
+    "week": 8,
+    "home": "Colts",
+    "away": "Titans",
+    "datetime": "2025-10-26T16:25:00-04:00"
+  },
+  {
+    "week": 8,
+    "home": "Steelers",
+    "away": "Packers",
+    "datetime": "2025-10-26T20:20:00-04:00"
+  },
+  {
+    "week": 8,
+    "home": "Chiefs",
+    "away": "Commanders",
+    "datetime": "2025-10-27T20:15:00-04:00"
+  },
+  {
+    "week": 9,
+    "home": "Dolphins",
+    "away": "Ravens",
+    "datetime": "2025-10-30T20:15:00-04:00"
+  },
+  {
+    "week": 9,
+    "home": "Bengals",
+    "away": "Bears",
+    "datetime": "2025-11-02T13:00:00-04:00"
+  },
+  {
+    "week": 9,
+    "home": "Lions",
+    "away": "Vikings",
+    "datetime": "2025-11-02T13:00:00-04:00"
+  },
+  {
+    "week": 9,
+    "home": "Packers",
+    "away": "Panthers",
+    "datetime": "2025-11-02T13:00:00-04:00"
+  },
+  {
+    "week": 9,
+    "home": "Texans",
+    "away": "Broncos",
+    "datetime": "2025-11-02T13:00:00-04:00"
+  },
+  {
+    "week": 9,
+    "home": "Patriots",
+    "away": "Falcons",
+    "datetime": "2025-11-02T13:00:00-04:00"
+  },
+  {
+    "week": 9,
+    "home": "Giants",
+    "away": "49ers",
+    "datetime": "2025-11-02T13:00:00-04:00"
+  },
+  {
+    "week": 9,
+    "home": "Steelers",
+    "away": "Colts",
+    "datetime": "2025-11-02T13:00:00-04:00"
+  },
+  {
+    "week": 9,
+    "home": "Titans",
+    "away": "Chargers",
+    "datetime": "2025-11-02T13:00:00-04:00"
+  },
+  {
+    "week": 9,
+    "home": "Rams",
+    "away": "Saints",
+    "datetime": "2025-11-02T16:05:00-04:00"
+  },
+  {
+    "week": 9,
+    "home": "Raiders",
+    "away": "Jaguars",
+    "datetime": "2025-11-02T16:05:00-04:00"
+  },
+  {
+    "week": 9,
+    "home": "Bills",
+    "away": "Chiefs",
+    "datetime": "2025-11-02T16:25:00-04:00"
+  },
+  {
+    "week": 9,
+    "home": "Commanders",
+    "away": "Seahawks",
+    "datetime": "2025-11-02T20:20:00-04:00"
+  },
+  {
+    "week": 9,
+    "home": "Cowboys",
+    "away": "Cardinals",
+    "datetime": "2025-11-03T20:15:00-04:00"
+  },
+  {
+    "week": 10,
+    "home": "Broncos",
+    "away": "Raiders",
+    "datetime": "2025-11-06T16:05:00-04:00"
+  },
+  {
+    "week": 10,
+    "home": "Colts",
+    "away": "Falcons",
+    "datetime": "2025-11-09T09:30:00-04:00"
+  },
+  {
+    "week": 10,
+    "home": "Panthers",
+    "away": "Saints",
+    "datetime": "2025-11-09T13:00:00-04:00"
+  },
+  {
+    "week": 10,
+    "home": "Bears",
+    "away": "Giants",
+    "datetime": "2025-11-09T13:00:00-04:00"
+  },
+  {
+    "week": 10,
+    "home": "Texans",
+    "away": "Jaguars",
+    "datetime": "2025-11-09T13:00:00-04:00"
+  },
+  {
+    "week": 10,
+    "home": "Dolphins",
+    "away": "Bills",
+    "datetime": "2025-11-09T13:00:00-04:00"
+  },
+  {
+    "week": 10,
+    "home": "Vikings",
+    "away": "Ravens",
+    "datetime": "2025-11-09T13:00:00-04:00"
+  },
+  {
+    "week": 10,
+    "home": "Jets",
+    "away": "Browns",
+    "datetime": "2025-11-09T13:00:00-04:00"
+  },
+  {
+    "week": 10,
+    "home": "Buccaneers",
+    "away": "Patriots",
+    "datetime": "2025-11-09T13:00:00-04:00"
+  },
+  {
+    "week": 10,
+    "home": "Seahawks",
+    "away": "Cardinals",
+    "datetime": "2025-11-09T16:05:00-04:00"
+  },
+  {
+    "week": 10,
+    "home": "49ers",
+    "away": "Rams",
+    "datetime": "2025-11-09T16:25:00-04:00"
+  },
+  {
+    "week": 10,
+    "home": "Commanders",
+    "away": "Lions",
+    "datetime": "2025-11-09T16:25:00-04:00"
+  },
+  {
+    "week": 10,
+    "home": "Chargers",
+    "away": "Steelers",
+    "datetime": "2025-11-09T20:20:00-04:00"
+  },
+  {
+    "week": 10,
+    "home": "Packers",
+    "away": "Eagles",
+    "datetime": "2025-11-10T20:20:00-04:00"
+  },
+  {
+    "week": 11,
+    "home": "Patriots",
+    "away": "Jets",
+    "datetime": "2025-11-13T20:15:00-04:00"
+  },
+  {
+    "week": 11,
+    "home": "Dolphins",
+    "away": "Commanders",
+    "datetime": "2025-11-16T09:30:00-04:00"
+  },
+  {
+    "week": 11,
+    "home": "Falcons",
+    "away": "Falcons",
+    "datetime": "2025-11-16T13:00:00-04:00"
+  },
+  {
+    "week": 11,
+    "home": "Bills",
+    "away": "Buccaneers",
+    "datetime": "2025-11-16T13:00:00-04:00"
+  },
+  {
+    "week": 11,
+    "home": "Jaguars",
+    "away": "Chargers",
+    "datetime": "2025-11-16T13:00:00-04:00"
+  },
+  {
+    "week": 11,
+    "home": "Vikings",
+    "away": "Bears",
+    "datetime": "2025-11-16T13:00:00-04:00"
+  },
+  {
+    "week": 11,
+    "home": "Giants",
+    "away": "Packers",
+    "datetime": "2025-11-16T13:00:00-04:00"
+  },
+  {
+    "week": 11,
+    "home": "Steelers",
+    "away": "Bengals",
+    "datetime": "2025-11-16T13:00:00-04:00"
+  },
+  {
+    "week": 11,
+    "home": "Titans",
+    "away": "Texans",
+    "datetime": "2025-11-16T13:00:00-04:00"
+  },
+  {
+    "week": 11,
+    "home": "Cardinals",
+    "away": "49ers",
+    "datetime": "2025-11-16T16:05:00-04:00"
+  },
+  {
+    "week": 11,
+    "home": "Rams",
+    "away": "Seahawks",
+    "datetime": "2025-11-16T16:05:00-04:00"
+  },
+  {
+    "week": 11,
+    "home": "Browns",
+    "away": "Ravens",
+    "datetime": "2025-11-16T16:25:00-04:00"
+  },
+  {
+    "week": 11,
+    "home": "Broncos",
+    "away": "Chiefs",
+    "datetime": "2025-11-16T16:25:00-04:00"
+  },
+  {
+    "week": 11,
+    "home": "Eagles",
+    "away": "Lions",
+    "datetime": "2025-11-16T20:20:00-04:00"
+  },
+  {
+    "week": 11,
+    "home": "Raiders",
+    "away": "Cowboys",
+    "datetime": "2025-11-17T20:15:00-04:00"
+  },
+  {
+    "week": 12,
+    "home": "Texans",
+    "away": "Bills",
+    "datetime": "2025-11-20T20:15:00-04:00"
+  },
+  {
+    "week": 12,
+    "home": "Ravens",
+    "away": "Jets",
+    "datetime": "2025-11-23T13:00:00-04:00"
+  },
+  {
+    "week": 12,
+    "home": "Bears",
+    "away": "Steelers",
+    "datetime": "2025-11-23T13:00:00-04:00"
+  },
+  {
+    "week": 12,
+    "home": "Bengals",
+    "away": "Patriots",
+    "datetime": "2025-11-23T13:00:00-04:00"
+  },
+  {
+    "week": 12,
+    "home": "Lions",
+    "away": "Giants",
+    "datetime": "2025-11-23T13:00:00-04:00"
+  },
+  {
+    "week": 12,
+    "home": "Packers",
+    "away": "Vikings",
+    "datetime": "2025-11-23T13:00:00-04:00"
+  },
+  {
+    "week": 12,
+    "home": "Chiefs",
+    "away": "Colts",
+    "datetime": "2025-11-23T13:00:00-04:00"
+  },
+  {
+    "week": 12,
+    "home": "Titans",
+    "away": "Seahawks",
+    "datetime": "2025-11-23T13:00:00-04:00"
+  },
+  {
+    "week": 12,
+    "home": "Raiders",
+    "away": "Browns",
+    "datetime": "2025-11-23T16:05:00-04:00"
+  }, 
+   {
+    "week": 12,
+    "home": "Cardinals",
+    "away": "Jaguars",
+    "datetime": "2025-11-23T16:05:00-04:00"
+  },
+  {
+    "week": 12,
+    "home": "Cowboys",
+    "away": "Eagles",
+    "datetime": "2025-11-23T16:25:00-04:00"
+  },
+  {
+    "week": 12,
+    "home": "Saints",
+    "away": "Falcons",
+    "datetime": "2025-11-23T16:25:00-04:00"
+  },
+  {
+    "week": 12,
+    "home": "Rams",
+    "away": "Buccaneers",
+    "datetime": "2025-11-23T20:20:00-04:00"
+  },
+  {
+    "week": 12,
+    "home": "49ers",
+    "away": "Panthers",
+    "datetime": "2025-11-24T20:15:00-04:00"
+  },
+  {
+    "week": 13,
+    "home": "Lions",
+    "away": "Packers",
+    "datetime": "2025-11-27T13:00:00-04:00"
+  },
+  {
+    "week": 13,
+    "home": "Cowboys",
+    "away": "Chiefs",
+    "datetime": "2025-11-27T16:30:00-04:00"
+  },
+  {
+    "week": 13,
+    "home": "Ravens",
+    "away": "Bengals",
+    "datetime": "2025-11-27T20:20:00-04:00"
+  },
+  {
+    "week": 13,
+    "home": "Eagles",
+    "away": "Bears",
+    "datetime": "2025-11-28T15:00:00-04:00"
+  },
+  {
+    "week": 13,
+    "home": "Panthers",
+    "away": "Rams",
+    "datetime": "2025-11-30T13:00:00-04:00"
+  },
+  {
+    "week": 13,
+    "home": "Browns",
+    "away": "49ers",
+    "datetime": "2025-11-30T13:00:00-04:00"
+  },
+  {
+    "week": 13,
+    "home": "Colts",
+    "away": "Texans",
+    "datetime": "2025-11-30T13:00:00-04:00"
+  },
+  {
+    "week": 13,
+    "home": "Dolphins",
+    "away": "Saints",
+    "datetime": "2025-11-30T13:00:00-04:00"
+  },
+  {
+    "week": 13,
+    "home": "Jets",
+    "away": "Falcons",
+    "datetime": "2025-11-30T13:00:00-04:00"
+  },
+  {
+    "week": 13,
+    "home": "Buccaneers",
+    "away": "Cardinals",
+    "datetime": "2025-11-30T13:00:00-04:00"
+  },
+  {
+    "week": 13,
+    "home": "Titans",
+    "away": "Jaguars",
+    "datetime": "2025-11-30T13:00:00-04:00"
+  },
+  {
+    "week": 13,
+    "home": "Seahawks",
+    "away": "Vikings",
+    "datetime": "2025-11-30T16:05:00-04:00"
+  },
+  {
+    "week": 13,
+    "home": "Chargers",
+    "away": "Raiders",
+    "datetime": "2025-11-30T16:25:00-04:00"
+  },
+  {
+    "week": 13,
+    "home": "Steelers",
+    "away": "Bills",
+    "datetime": "2025-11-30T16:25:00-04:00"
+  },
+  {
+    "week": 13,
+    "home": "Commanders",
+    "away": "Broncos",
+    "datetime": "2025-11-30T20:20:00-04:00"
+  },
+  {
+    "week": 13,
+    "home": "Patriots",
+    "away": "Giants",
+    "datetime": "2025-12-01T20:15:00-04:00"
+  },
+  {
+    "week": 14,
+    "home": "Lions",
+    "away": "Cowboys",
+    "datetime": "2025-12-04T20:15:00-04:00"
+  },
+  {
+    "week": 14,
+    "home": "Falcons",
+    "away": "Seahawks",
+    "datetime": "2025-12-07T13:00:00-04:00"
+  },
+  {
+    "week": 14,
+    "home": "Ravens",
+    "away": "Steelers",
+    "datetime": "2025-12-07T13:00:00-04:00"
+  },
+  {
+    "week": 14,
+    "home": "Browns",
+    "away": "Titans",
+    "datetime": "2025-12-07T13:00:00-04:00"
+  },
+  {
+    "week": 14,
+    "home": "Packers",
+    "away": "Bears",
+    "datetime": "2025-12-07T13:00:00-04:00"
+  },
+  {
+    "week": 14,
+    "home": "Jaguars",
+    "away": "Colts",
+    "datetime": "2025-12-07T13:00:00-04:00"
+  },
+  {
+    "week": 14,
+    "home": "Vikings",
+    "away": "Commanders",
+    "datetime": "2025-12-07T13:00:00-04:00"
+  },
+  {
+    "week": 14,
+    "home": "Jets",
+    "away": "Dolphins",
+    "datetime": "2025-12-07T13:00:00-04:00"
+  },
+  {
+    "week": 14,
+    "home": "Buccaneers",
+    "away": "Saints",
+    "datetime": "2025-12-07T13:00:00-04:00"
+  },
+  {
+    "week": 14,
+    "home": "Raiders",
+    "away": "Broncos",
+    "datetime": "2025-12-07T16:05:00-04:00"
+  },
+  {
+    "week": 14,
+    "home": "Cardinals",
+    "away": "Rams",
+    "datetime": "2025-12-07T16:25:00-04:00"
+  },
+  {
+    "week": 14,
+    "home": "Bills",
+    "away": "Bengals",
+    "datetime": "2025-12-07T16:25:00-04:00"
+  },
+  {
+    "week": 14,
+    "home": "Chiefs",
+    "away": "Texans",
+    "datetime": "2025-12-07T20:20:00-04:00"
+  },
+  {
+    "week": 14,
+    "home": "Chargers",
+    "away": "Eagles",
+    "datetime": "2025-12-08T20:15:00-04:00"
+  },
+  {
+    "week": 15,
+    "home": "Buccaneers",
+    "away": "Falcons",
+    "datetime": "2025-12-11T20:15:00-04:00"
+  },
+  {
+    "week": 15,
+    "home": "Bears",
+    "away": "Browns",
+    "datetime": "2025-12-14T13:00:00-04:00"
+  },
+  {
+    "week": 15,
+    "home": "Bengals",
+    "away": "Ravens",
+    "datetime": "2025-12-14T13:00:00-04:00"
+  },
+  {
+    "week": 15,
+    "home": "Texans",
+    "away": "Cardinals",
+    "datetime": "2025-12-14T13:00:00-04:00"
+  },
+  {
+    "week": 15,
+    "home": "Jaguars",
+    "away": "Jets",
+    "datetime": "2025-12-14T13:00:00-04:00"
+  },
+  {
+    "week": 15,
+    "home": "Chiefs",
+    "away": "Chargers",
+    "datetime": "2025-12-14T13:00:00-04:00"
+  },
+  {
+    "week": 15,
+    "home": "Packers",
+    "away": "Bills",
+    "datetime": "2025-12-14T13:00:00-04:00"
+  },
+  {
+    "week": 15,
+    "home": "Giants",
+    "away": "Commanders",
+    "datetime": "2025-12-14T13:00:00-04:00"
+  },
+  {
+    "week": 15,
+    "home": "Eagles",
+    "away": "Raiders",
+    "datetime": "2025-12-14T13:00:00-04:00"
+  },
+  {
+    "week": 15,
+    "home": "Broncos",
+    "away": "Packers",
+    "datetime": "2025-12-14T16:25:00-04:00"
+  },
+  {
+    "week": 15,
+    "home": "Rams",
+    "away": "Lions",
+    "datetime": "2025-12-14T16:25:00-04:00"
+  },
+  {
+    "week": 15,
+    "home": "Saints",
+    "away": "Panthers",
+    "datetime": "2025-12-14T16:25:00-04:00"
+  },
+  {
+    "week": 15,
+    "home": "Seahawks",
+    "away": "Colts",
+    "datetime": "2025-12-14T16:25:00-04:00"
+  },
+  {
+    "week": 15,
+    "home": "49ers",
+    "away": "Titans",
+    "datetime": "2025-12-14T16:25:00-04:00"
+  },
+  {
+    "week": 15,
+    "home": "Cowboys",
+    "away": "Vikings",
+    "datetime": "2025-12-14T20:20:00-04:00"
+  },
+  {
+    "week": 15,
+    "home": "Steelers",
+    "away": "Dolphins",
+    "datetime": "2025-12-15T20:15:00-04:00"
+  },
+  {
+    "week": 16,
+    "home": "Seahawks",
+    "away": "Rams",
+    "datetime": "2025-12-18T16:15:00-04:00"
+  },
+  {
+    "week": 16,
+    "home": "Bears",
+    "away": "Packers",
+    "datetime": "TBD"
+  },
+  {
+    "week": 16,
+    "home": "Commanders",
+    "away": "Eagles",
+    "datetime": "TBD"
+  },
+  {
+    "week": 16,
+    "home": "Ravens",
+    "away": "Patriots",
+    "datetime": "2025-12-21T13:00:00-04:00"
+  },
+  {
+    "week": 16,
+    "home": "Panthers",
+    "away": "Buccaneers",
+    "datetime": "2025-12-21T13:00:00-04:00"
+  },
+  {
+    "week": 16,
+    "home": "Bills",
+    "away": "Browns",
+    "datetime": "2025-12-21T13:00:00-04:00"
+  },
+  {
+    "week": 16,
+    "home": "Cowboys",
+    "away": "Chargers",
+    "datetime": "2025-12-21T13:00:00-04:00"
+  },
+  {
+    "week": 16,
+    "home": "Saints",
+    "away": "Jets",
+    "datetime": "2025-12-21T13:00:00-04:00"
+  },
+  {
+    "week": 16,
+    "home": "Giants",
+    "away": "Vikings",
+    "datetime": "2025-12-21T13:00:00-04:00"
+  },
+  {
+    "week": 16,
+    "home": "Titans",
+    "away": "Chiefs",
+    "datetime": "2025-12-21T13:00:00-04:00"
+  },
+  {
+    "week": 16,
+    "home": "Cardinals",
+    "away": "Falcons",
+    "datetime": "2025-12-21T16:05:00-04:00"
+  },
+  {
+    "week": 16,
+    "home": "Broncos",
+    "away": "Jaguars",
+    "datetime": "2025-12-21T16:05:00-04:00"
+  },
+  {
+    "week": 16,
+    "home": "Lions",
+    "away": "Steelers",
+    "datetime": "2025-12-21T16:25:00-04:00"
+  },
+  {
+    "week": 16,
+    "home": "Texans",
+    "away": "Raiders",
+    "datetime": "2025-12-21T16:25:00-04:00"
+  },
+  {
+    "week": 16,
+    "home": "Dolphins",
+    "away": "Bengals",
+    "datetime": "2025-12-21T20:20:00-04:00"
+  },
+  {
+    "week": 16,
+    "home": "Colts",
+    "away": "49ers",
+    "datetime": "2025-12-22T20:15:00-04:00"
+  }
+]
